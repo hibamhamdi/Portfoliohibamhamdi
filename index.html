@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title">Portfolio - Hiba Mhamdi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigation latérale">
+      <div class="sidebar-top">
+        <span class="brand" data-i18n="name">Hiba Mhamdi</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#apropos" class="active" data-i18n="navAbout">À propos</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projets" data-i18n="navProjects">Projets réalisés</a>
+        <a href="#attestations" data-i18n="navCerts">Attestations</a>
+        <a href="#cv" data-i18n="navCv">CV &amp; Expériences</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+    </aside>
+
+    <div class="workspace">
+      <header>
+        <div class="top-bar">
+          <button
+            type="button"
+            class="menu-btn"
+            id="menu-btn"
+            aria-label="Afficher ou masquer le menu"
+            aria-expanded="true"
+            aria-controls="sidebar"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <img class="Image" src="Attestations/images/profile.png" alt="Photo de profil - Hiba Mhamdi">
+
+          <div class="title-block">
+            <h1 data-i18n="name">Hiba Mhamdi</h1>
+            <p data-i18n="subtitle">Traduction trilingue : arabe, français et anglais.</p>
+          </div>
+
+          <div class="lang-switch" role="group" aria-label="Choisir la langue">
+            <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-lang="ar">AR</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="apropos">
+          <h2 data-i18n="aboutTitle">À propos</h2>
+          <p data-i18n="aboutText">Étudiante en Master de traduction rédactionnelle à l'École Supérieure Roi Fahd de Traduction à Tanger, spécialisée dans la traduction entre l'arabe, le français et l'anglais.</p>
+        </section>
+
+        <section id="services">
+          <h2 data-i18n="servicesTitle">Services de traduction</h2>
+          <ul>
+            <li data-i18n="srv1">Traduction rédactionnelle (arabe, français, anglais)</li>
+            <li data-i18n="srv2">Révision, relecture et adaptation de textes</li>
+            <li data-i18n="srv3">Traduction institutionnelle et diplomatique</li>
+          </ul>
+        </section>
+
+        <section id="projets">
+          <h2 data-i18n="projectsTitle">Projets réalisés</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3 data-i18n="p1Title">Rapport de stage</h3>
+              <p data-i18n="p1Desc">Document de synthèse et retour d'expérience lié au parcours académique et professionnel.</p>
+              <span class="tag">PDF</span>
+              <a href="Attestations/projects/internship-report.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </article>
+
+            <article class="project-card">
+              <h3 data-i18n="p2Title">Traduction de rapports institutionnels</h3>
+              <p data-i18n="p2Desc">Adaptation et révision bilingue de notes de synthèse et documents administratifs avec rigueur terminologique.</p>
+              <span class="tag">FR ↔ AR</span>
+            </article>
+
+            <article class="project-card">
+              <h3 data-i18n="p3Title">Glossaire diplomatique trilingue</h3>
+              <p data-i18n="p3Desc">Structuration d'équivalences terminologiques liées à la communication institutionnelle et au protocole.</p>
+              <span class="tag">AR / FR / EN</span>
+            </article>
+          </div>
+        </section>
+
+        <section id="attestations">
+          <h2 data-i18n="certsTitle">Attestations &amp; Certifications</h2>
+          <ul class="certs-list">
+            <li>
+              <strong data-i18n="c1Title">Attestation 2024 — Institut Français</strong>
+              <a href="Attestations/certificates/Attestation2024Institutfran%C3%A7ais.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+            <li>
+              <strong data-i18n="c2Title">Attestation 2025 — Institut Français</strong>
+              <a href="Attestations/certificates/Attestation2025INSTITUT%20Fran%C3%A7ais.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+            <li>
+              <strong data-i18n="c3Title">Attestation Rotaract</strong>
+              <a href="Attestations/certificates/Attestation-Rotaract-1.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+            <li>
+              <strong data-i18n="c4Title">La nuit de la poésie</strong>
+              <a href="Attestations/certificates/La%20nuit%20de%20la%20po%C3%A9sie-1-4-1.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+          </ul>
+        </section>
+
+        <section id="cv">
+          <h2 data-i18n="cvTitle">CV &amp; Expériences</h2>
+          <p data-i18n="cvText">Licence en Éducation (ESEF), Master en traduction rédactionnelle (ESRFT Tanger) et expériences de rédaction, révision et accompagnement linguistique.</p>
+          <ul class="certs-list">
+            <li>
+              <strong data-i18n="cvAr">CV — Version Arabe</strong>
+              <a href="Attestations/cv/CV%20AR.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+            <li>
+              <strong data-i18n="cvEn">CV — Version Anglaise</strong>
+              <a href="Attestations/cv/CV%20EN.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+            <li>
+              <strong data-i18n="cvFr">CV — Version Française</strong>
+              <a href="Attestations/cv/CV%20FR.pdf" target="_blank" rel="noopener" data-i18n="viewPdf">Voir PDF</a>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer id="contact">
+        <p>
+          <span data-i18n="contactLabel">Contact :</span>
+          <a class="mail-link" href="mailto:hibamhamdi.translator@gmail.com">
+            <span id="email-text">hibamhamdi.translator@gmail.com</span>
+          </a>
+          <button type="button" id="copy-btn" data-i18n="copyBtn">Copier</button>
+        </p>
+        <p id="copy-msg"></p>
+      </footer>
+    </div>
+  </div>
+
+  <button type="button" class="chat-fab" id="chat-fab" aria-expanded="false" data-i18n="assistantBtn">
+    Assistant
+  </button>
+
+  <section class="chat-box" id="chat-box" aria-label="Assistant de présentation" hidden>
+    <div class="chat-header">
+      <strong data-i18n="assistantTitle">Assistant Hiba</strong>
+      <button type="button" id="chat-close" aria-label="Fermer">&times;</button>
+    </div>
+
+    <div class="chat-quick-replies" aria-label="Questions rapides">
+      <button type="button" class="quick-btn" data-q="Langues" data-i18n="qLang">Langues</button>
+      <button type="button" class="quick-btn" data-q="CV et projets" data-i18n="qCv">CV &amp; Projets</button>
+      <button type="button" class="quick-btn" data-q="Contact" data-i18n="qContact">Contact</button>
+    </div>
+
+    <div class="chat-messages" id="chat-messages">
+      <div class="msg bot" id="chat-greeting" data-i18n="chatGreeting">Bonjour. Cet assistant présente le profil de traduction trilingue (FR, AR, EN).</div>
+    </div>
+
+    <form class="chat-form" id="chat-form">
+      <input type="text" id="chat-input" data-i18n-placeholder="chatPlaceholder" placeholder="Ex. : langues, CV, contact..." required>
+      <button type="submit" data-i18n="sendBtn">Envoyer</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
